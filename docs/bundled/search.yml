@@ -11864,7 +11864,10 @@ paths:
                   "anchoring": "is",
                   "alternatives": false,
                   "context": "mobile",
-                  "filters": "genre:comedy"
+                  "filters": "genre:comedy",
+                  "excludeContexts": [
+                    "womens_sale"
+                  ]
                 }
               ],
               "consequence": {
@@ -12152,7 +12155,10 @@ paths:
                 "anchoring": "is",
                 "alternatives": false,
                 "context": "mobile",
-                "filters": "genre:comedy"
+                "filters": "genre:comedy",
+                "excludeContexts": [
+                  "womens_sale"
+                ]
               }
             }
             '
@@ -12953,7 +12959,10 @@ paths:
                     "anchoring": "is",
                     "alternatives": false,
                     "context": "mobile",
-                    "filters": "genre:comedy"
+                    "filters": "genre:comedy",
+                    "excludeContexts": [
+                      "womens_sale"
+                    ]
                   }
                 ],
                 "consequence": {
@@ -13241,7 +13250,10 @@ paths:
                   "anchoring": "is",
                   "alternatives": false,
                   "context": "mobile",
-                  "filters": "genre:comedy"
+                  "filters": "genre:comedy",
+                  "excludeContexts": [
+                    "womens_sale"
+                  ]
                 }
               }
             ]
@@ -26402,6 +26414,22 @@ components:
           $ref: '#/components/schemas/anchoring'
         context:
           $ref: '#/components/schemas/context'
+        excludeContexts:
+          type: array
+          maxItems: 25
+          description: >
+            Rule contexts that stop the condition from matching.
+
+
+            If the search's `ruleContexts` include one of these values, the
+            condition doesn't match, even if `context` matches.
+
+            Requires `context`.
+          items:
+            type: string
+            pattern: '[A-Za-z0-9_-]+'
+          example:
+            - womens_sale
         filters:
           type: string
           description: >
