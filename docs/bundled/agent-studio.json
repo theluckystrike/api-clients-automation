@@ -7096,6 +7096,11 @@
             "title": "isfromdashboard",
             "default": false
           },
+          "isEphemeral": {
+            "type": "boolean",
+            "title": "isephemeral",
+            "default": false
+          },
           "messageCount": {
             "type": "integer",
             "title": "messagecount",
@@ -7138,11 +7143,6 @@
                 "type": "null"
               }
             ]
-          },
-          "isEphemeral": {
-            "type": "boolean",
-            "title": "isephemeral",
-            "default": false
           }
         },
         "type": "object",
@@ -7847,6 +7847,11 @@
             "title": "isfromdashboard",
             "default": false
           },
+          "isEphemeral": {
+            "type": "boolean",
+            "title": "isephemeral",
+            "default": false
+          },
           "messageCount": {
             "type": "integer",
             "title": "messagecount",
@@ -7900,11 +7905,6 @@
           "analyticsDegraded": {
             "type": "boolean",
             "title": "analyticsdegraded",
-            "default": false
-          },
-          "isEphemeral": {
-            "type": "boolean",
-            "title": "isephemeral",
             "default": false
           }
         },
